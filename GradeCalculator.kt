@@ -109,6 +109,6 @@ fun main(args: Array<String>) {
         File(args[1]).writeText(data)
     }
     catch (e: Exception){
-        File("graded_marks").writeText(data)
+        File("graded_marks.csv").writeText(data)
     }
 }
